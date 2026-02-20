@@ -1,0 +1,10 @@
+{
+  "width": 900,
+  "height": 600,
+  "fps": 60,
+  "title": "Tank Arena",
+  "player_speed": 520,
+  "enemy_speed": 320,
+  "spawn_start": 2.5,
+  "spawn_min": 0.45
+}
